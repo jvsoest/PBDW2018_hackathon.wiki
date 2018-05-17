@@ -17,3 +17,4 @@ The current pre-filled values are applicable for the current example, and only n
 ## Step 2.3: Provide the correct SQL query
 The SQL query provided in the R2RML template does not work on every database, and needs to be changed manually.
 Please run the Validator notebook ([http://localhost:8888/notebooks/Validator.ipynb](http://localhost:8888/notebooks/Validator.ipynb)) to update the SQL query, to match the requirements. Please execute the cells step-by-step.
+**Mind that saving the SQL query means that the R2RML conversion tool (which runs every minute) needs to execute, before results apply.**
