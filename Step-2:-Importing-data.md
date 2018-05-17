@@ -19,3 +19,10 @@ The SQL query provided in the R2RML template does not work on every database, an
 Please run the Validator notebook ([http://localhost:8888/notebooks/Validator.ipynb](http://localhost:8888/notebooks/Validator.ipynb)) to update the SQL query, to match the requirements. Please execute the cells step-by-step.
 
 **Mind that saving the SQL query means that the R2RML conversion tool (which runs every minute) needs to execute, before results apply.**
+
+
+## Step 2.4: Mapping local terminologies to standard maintained terminologies
+Please run the termMapping notebook ([http://localhost:8888/notebooks/termMapping.ipynb](http://localhost:8888/notebooks/termMapping.ipynb)) as a whole to perform the actual terminology mapping.
+
+After saving/removing mappings, the notebook needs to be re-run before changes are shown.
+
