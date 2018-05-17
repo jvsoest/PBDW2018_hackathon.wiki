@@ -13,3 +13,7 @@ To load the template, please open and run the loadR2RML notebook at [http://loca
 In this notebook, the first cell gives a user input form to specify the RDF database (called SPARQL endpoint) URL, and the location of the mapping file. The second cell afterwards reads the mapping file, and saves the contents into the RDF database.
 
 The current pre-filled values are applicable for the current example, and only need to be changed when loading a different R2RML file and/or using a different SPARQL endpoint.
+
+## Step 2.3: Provide the correct SQL query
+The SQL query provided in the R2RML template does not work on every database, and needs to be changed manually.
+Please run the Validator notebook ([http://localhost:8888/notebooks/Validator.ipynb](http://localhost:8888/notebooks/Validator.ipynb)) to update the SQL query, to match the requirements. Please execute the cells step-by-step.
