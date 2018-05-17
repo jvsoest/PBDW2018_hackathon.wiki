@@ -25,8 +25,10 @@ Software mandatory for the hackathon is:
 #### On Ubuntu
 You can follow the instructions on [this page](https://docs.docker.com/install/linux/docker-ce/ubuntu/#set-up-the-repository).
 To do it faster, you can also perform the following commands in your terminal:
-```wget https://raw.githubusercontent.com/jvsoest/UnixSettings/master/installDocker.sh
-sh installDocker.sh```
+```
+wget https://raw.githubusercontent.com/jvsoest/UnixSettings/master/installDocker.sh
+sh installDocker.sh
+```
 After installation, it requires a logout/login to bring all changes into effect.
 
 #### On Windows 10
@@ -36,4 +38,4 @@ You can download it from [this page](https://store.docker.com/editions/community
 You can download it from [this page](https://store.docker.com/editions/community/docker-ce-desktop-mac), and follow the installation instructions.
 
 #### Testing your installation
-After succesfully installing docker, you can run the following command in your terminal ```docker run hello-world```qq
+After succesfully installing docker, you can run the following command in your terminal ```docker run hello-world```. This should give a response that every works, and is configured correctly.
