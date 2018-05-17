@@ -5,7 +5,11 @@ Some data sources are still in excel/csv files, and need to be imported manually
 
 If you just want to load the sample dataset, you can just run the complete notebook in the toolbar above, by pressing the fast-forward button.
 
+## Step 2.2: Load R2RML template
+After loading in the data, we need to load a conversion "recipe" to convert data from relational databases into triples. This conversion recipe is coded into the W3C recommended Relational 2 RDF Mapping Language (shorthand R2RML).
+This mapping language provides a syntax to describe the final data structure, and a method to provide SQL queries to retrieve data from relational databases.
+To load the template, please open and run the loadR2RML notebook at [http://localhost:8888/notebooks/loadR2RML.ipynb](http://localhost:8888/notebooks/loadR2RML.ipynb).
 
+In this notebook, the first cell gives a user input form to specify the RDF database (called SPARQL endpoint) URL, and the location of the mapping file. The second cell afterwards reads the mapping file, and saves the contents into the RDF database.
 
-
-
+The current pre-filled values are applicable for the current example, and only need to be changed when loading a different R2RML file and/or using a different SPARQL endpoint.
