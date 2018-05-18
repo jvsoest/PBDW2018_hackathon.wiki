@@ -5,7 +5,7 @@ Some data sources are still in excel/csv files, and need to be imported manually
 
 If you just want to load the sample dataset, you can just run the complete notebook in the toolbar above, by pressing the fast-forward button.
 
-![](images/Jupyter1.png)
+![](images/Jupyter1.PNG)
 
 ## Step 2.2: Load R2RML template
 After loading in the data, we need to load a conversion "recipe" to convert data from relational databases into triples. This conversion recipe is coded into the W3C recommended Relational 2 RDF Mapping Language (shorthand R2RML).
