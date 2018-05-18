@@ -34,6 +34,7 @@ After installation, it requires a logout/login to bring all changes into effect.
 You can download it from [this page](https://store.docker.com/editions/community/docker-ce-desktop-windows), and follow the installation instructions.
 - Use the default options (so don't select windows containers during installation)
 - You might need to switch on virtualization technology (VTx and VTd) in the BIOS
+- After installation, run Docker, go to Settings->Shared Drives and Check your local drive (e.g. C)
 
 ### On MacOS
 You can download it from [this page](https://store.docker.com/editions/community/docker-ce-desktop-mac), and follow the installation instructions.
