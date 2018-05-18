@@ -1,1 +1,1 @@
-![](/images/pre-hackathon-dry-run-group.png)
+![](images/pre-hackathon-dry-run-group.png)
