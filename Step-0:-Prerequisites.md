@@ -17,6 +17,7 @@ In case of Windows 7, a virtual machine running Ubuntu 18.04, with 4-6 GB of RAM
 Software mandatory for the hackathon is:
 * [Docker Community Edition](https://www.docker.com/community-edition) (native on Ubuntu, "for Windows" or "for Mac")
 * [Python 2.7](https://www.python.org/downloads/) (with pip as dependency manager)
+* [Visual Studio Code](https://code.visualstudio.com/) (or another generic editor)
 
 ## Installing docker
 
