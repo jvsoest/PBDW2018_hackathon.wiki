@@ -1,0 +1,1 @@
+1. Go to the data desk and grab a USB stick
