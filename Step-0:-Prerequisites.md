@@ -37,9 +37,9 @@ You can download it from [this page](https://store.docker.com/editions/community
 - After installation, run Docker, go to Settings->Shared Drives and Check your local drive (e.g. C)
 - After installation, run Docker, go to Settings->Advanced and increase the Memory to 4096MB
 
-
 ### On MacOS
 You can download it from [this page](https://store.docker.com/editions/community/docker-ce-desktop-mac), and follow the installation instructions.
+- After installation, run Docker, go to Settings->Advanced and increase the Memory to 4096MB
 
 ### Testing your installation
 After succesfully installing docker, you can run the following command in your terminal ```docker run hello-world```. This should give a response that every works, and is configured correctly.
