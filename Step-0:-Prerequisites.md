@@ -35,6 +35,8 @@ You can download it from [this page](https://store.docker.com/editions/community
 - Use the default options (so don't select windows containers during installation)
 - You might need to switch on virtualization technology (VTx and VTd) in the BIOS
 - After installation, run Docker, go to Settings->Shared Drives and Check your local drive (e.g. C)
+- After installation, run Docker, go to Settings->Advanced and increase the Memory to 4096MB
+
 
 ### On MacOS
 You can download it from [this page](https://store.docker.com/editions/community/docker-ce-desktop-mac), and follow the installation instructions.
