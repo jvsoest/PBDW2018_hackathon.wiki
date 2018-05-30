@@ -17,7 +17,7 @@ Python is already pre-installed on MacOS, please continue with step 2 below.
 ```
 curl -o get-pip.py https://bootstrap.pypa.io/get-pip.py
 sudo python get-pip.py
-sudo pip install pydicom
+sudo pip install requests
 ```
 
 ## Install and configure data station
