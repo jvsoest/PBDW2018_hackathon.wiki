@@ -12,7 +12,7 @@ To run the PHT client application, we need Python (v2.7 or 3.x), including the r
 
 **On MacOS / Linux:**
 Python is already pre-installed on MacOS, please continue with step 2 below.
-1. Open a terminal window and run the command ```sudo apt-get update && apt-get install -y python```
+1. Open a terminal window and run the command ```sudo apt-get update && apt-get install -y python curl```
 2. Run the following set of commands:
 ```
 curl -o get-pip.py https://bootstrap.pypa.io/get-pip.py
