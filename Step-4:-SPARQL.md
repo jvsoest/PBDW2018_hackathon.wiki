@@ -4,6 +4,7 @@
 3. For the moment switch of inference (click on >> on the right hand side - include inferred data should be off)
 4. Run this basic SPARQL query
 `SELECT ?s ?p ?o WHERE { ?s ?p ?o . } LIMIT 10`
+![](images/SPARQL_Patients.PNG)
 
 ## SPARQL for patients
 1. SPARQL for your patients given that
