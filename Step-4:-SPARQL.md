@@ -38,4 +38,4 @@ Codes like ncit:C28421 do not mean much to humans. Here we are going to look up 
 
  
 # SPARQL to combine Radiomics and Clinical Data
-
+Check out query.sparql (in the downloaded folder)
