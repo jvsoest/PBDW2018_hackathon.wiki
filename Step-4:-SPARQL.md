@@ -1,4 +1,4 @@
-## Basic SPARQL
+# Basic SPARQL
 1. Go to the SPARQL interface of your RDF store at http://localhost:7200/sparql
 2. Make sure you are connected to the data repository (top right)
 3. For the moment switch of inference (click on >> on the right hand side - include inferred data should be off)
@@ -37,4 +37,5 @@ Codes like ncit:C28421 do not mean much to humans. Here we are going to look up 
 ![](images/SPARQL_Patient_Sex_Type_Inferred_Label_SuperclassRemoved.PNG)
 
  
+# SPARQL to combine Radiomics and Clinical Data
 
