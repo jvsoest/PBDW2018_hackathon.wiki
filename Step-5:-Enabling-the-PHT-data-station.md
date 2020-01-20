@@ -22,7 +22,7 @@ sudo pip install requests
 
 ## Install and configure data station
 To install the PHT data station, please execute the following instructions:
-1. Download the latest version of the data station software [here](https://github.com/PersonalHealthTrain/PyTaskManager/archive/master.zip)
+1. Download the latest version of the data station software [here](https://github.com/PersonalHealthTrain/PyTaskManager/archive/1.0.zip)
 2. Extract the downloaded zip file
 3. Go to the "client" folder, and edit the file `config.json`
   a. Change the fields "name", "institute", "country", "email" according to your own description/preferences.
